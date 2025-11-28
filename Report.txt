@@ -1,0 +1,33 @@
+COMPAS Recidivism Risk Assessment Bias Audit Report
+Executive Summary
+This audit analyzed the COMPAS recidivism dataset using IBM's AI Fairness 360 toolkit to identify racial bias in risk assessment algorithms used in criminal justice.
+Key Findings
+Significant Racial Disparities Detected:
+The analysis reveals substantial bias against African-American defendants compared to Caucasian defendants:
+
+False Positive Rate Disparity: African-Americans experience significantly higher false positive rates (predicted to reoffend but did not), resulting in harsher treatment for individuals who would not actually recidivate.
+Disparate Impact: The Disparate Impact metric falls below 0.8, indicating that African-Americans are less likely to receive favorable risk scores than Caucasians with similar characteristics, violating the "80% rule" commonly used in discrimination law.
+Unequal Opportunity: The Equal Opportunity Difference metric shows that true positive rates differ substantially between racial groups, meaning the system fails to identify actual recidivists equally across races.
+Statistical Parity Violation: The positive prediction rates differ significantly between groups, with African-Americans receiving high-risk classifications at disproportionate rates.
+
+Impact Assessment
+These biases have severe real-world consequences: wrongful detention, harsher sentencing, denial of parole, and perpetuation of systemic racism in criminal justice. False positives disproportionately harm African-American defendants who pose no actual risk.
+Remediation Steps
+Immediate Actions:
+
+Suspend Use: Halt COMPAS deployment until bias is remediated
+Implement Reweighing: Apply preprocessing techniques to balance training data representation
+Human Override Protocols: Require judicial review of all high-risk classifications
+
+Long-term Solutions:
+
+Diverse Training Data: Collect balanced datasets across racial groups
+Fairness Constraints: Implement algorithmic fairness constraints during model training (equalized odds, demographic parity)
+Regular Audits: Quarterly bias testing with intersectional analysis
+Transparency: Provide defendants with risk score explanations and appeal mechanisms
+Alternative Approaches: Explore non-algorithmic risk assessment methods focusing on dynamic risk factors rather than static demographic features
+
+Accountability:
+Establish independent oversight boards to monitor system performance and investigate disparate impact claims.
+Conclusion
+The COMPAS system exhibits systematic racial bias that violates fairness principles and perpetuates inequality. Immediate intervention and comprehensive reform are essential to prevent ongoing harm to minority communities.

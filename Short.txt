@@ -1,0 +1,30 @@
+Short Answer Questions
+Q1: Define algorithmic bias and provide two examples of how it manifests in AI systems.
+Algorithmic bias occurs when AI systems produce systematically unfair outcomes that discriminate against certain groups due to flawed data, design choices, or assumptions built into the algorithm.
+Two examples:
+
+Hiring algorithms: Systems trained on historical hiring data may learn to favor male candidates for technical positions if the training data reflects past gender discrimination, perpetuating workplace inequality.
+Facial recognition systems: These have shown significantly higher error rates for darker-skinned individuals and women compared to lighter-skinned men, leading to misidentification issues in law enforcement and security applications.
+
+
+Q2: Explain the difference between transparency and explainability in AI. Why are both important?
+Transparency refers to openness about an AI system's design, including its training data, development process, limitations, and who built it. It's about making information accessible to stakeholders.
+Explainability refers to the ability to understand and interpret how an AI system makes specific decisions, essentially answering "why did the system produce this particular output?"
+Both are important because transparency builds trust and enables accountability by allowing scrutiny of AI systems, while explainability helps users understand individual decisions, enables debugging, supports appeals processes, and helps identify potential biases or errors in real-world applications.
+
+Q3: How does GDPR (General Data Protection Regulation) impact AI development in the EU?
+GDPR significantly impacts AI development through several requirements:
+
+Organizations must obtain explicit consent before collecting and processing personal data for AI training
+Data subjects have the "right to explanation" for automated decisions that significantly affect them, requiring some level of AI explainability
+Data minimization principles require collecting only necessary data, limiting training datasets
+Individuals have rights to access, correct, and delete their data, creating challenges for AI models already trained on that data
+Organizations must conduct Data Protection Impact Assessments for high-risk AI applications
+Significant fines for non-compliance (up to 4% of global revenue) incentivize careful AI governance
+
+
+Ethical Principles Matching
+A) Justice → 4 - Fair distribution of AI benefits and risks.
+B) Non-maleficence → 1 - Ensuring AI does not harm individuals or society.
+C) Autonomy → 2 - Respecting users' right to control their data and decisions.
+D) Sustainability → 3 - Designing AI to be environmentally friendly.
